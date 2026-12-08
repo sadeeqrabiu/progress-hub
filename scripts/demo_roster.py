@@ -16,8 +16,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent / "demo"
 
 MENTORS = {
-    "mo-sentinel": "Maryam Odu",
-    "sam-sentinel": "Samuel Okoro",
+    "mo-sentinel": "Molly Hart",
+    "sam-sentinel": "Samuel Brooks",
 }
 
 PLAN = {
@@ -76,8 +76,8 @@ SETUP = week(
 
 # login: (name, mentor, languages, focus, done objective ids, {monday: week})
 SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str, list[str]]]]] = {
-    "tunde-a": (
-        "Tunde Adeyemi",
+    "tom-a": (
+        "Thomas Archer",
         "mo-sentinel",
         ["Go"],
         "Architect v2 CLI",
@@ -90,8 +90,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             )
         },
     ),
-    "musab": (
-        "Musa Bello",
+    "mattb": (
+        "Matthew Bell",
         "mo-sentinel",
         ["Python", "TypeScript"],
         "Architect v2 parser",
@@ -115,8 +115,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             ),
         },
     ),
-    "ibsani": (
-        "Ibrahim Sani",
+    "isaacs": (
+        "Isaac Shaw",
         "mo-sentinel",
         ["Rust"],
         "Architect v2 indexer",
@@ -137,8 +137,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             ),
         },
     ),
-    "kelnwosu": (
-        "Kelechi Nwosu",
+    "kwalsh": (
+        "Kieran Walsh",
         "mo-sentinel",
         ["TypeScript"],
         "Architect v2 web docs",
@@ -167,8 +167,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             ),
         },
     ),
-    "zainab-y": (
-        "Zainab Yusuf",
+    "zoe-y": (
+        "Zoe Young",
         "mo-sentinel",
         ["Python", "Go"],
         "Architect v2 parser",
@@ -182,15 +182,15 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
                 nxt=["Open the PR for issue 109"],
             ),
             W49: week(
-                ["Opened and merged my first PR", "Reviewed Ada's PR"],
+                ["Opened and merged my first PR", "Reviewed Amy's PR"],
                 links=[pr(137, "C2"), pr(142, "P2")],
                 learned=["How to split a change into small commits"],
                 nxt=["Start Week 4: pick a second, larger issue"],
             ),
         },
     ),
-    "ada-o": (
-        "Ada Okafor",
+    "amy-o": (
+        "Amy Owens",
         "sam-sentinel",
         ["TypeScript", "Python"],
         "Architect v2 web UI",
@@ -203,15 +203,15 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
                 nxt=["Claim a UI issue"],
             ),
             W49: week(
-                ["Claimed issue 125", "Reviewed Halima's first test PR"],
+                ["Claimed issue 125", "Reviewed Hannah's first test PR"],
                 links=[issue(125, "C1"), pr(144, "P2")],
                 learned=["The component test setup"],
                 nxt=["Open the PR for issue 125"],
             ),
         },
     ),
-    "halima-g": (
-        "Halima Garba",
+    "hgrant": (
+        "Hannah Grant",
         "sam-sentinel",
         ["Python"],
         "Architect v2 tests",
@@ -224,15 +224,15 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
                 nxt=["Claim a test-coverage issue"],
             ),
             W49: week(
-                ["Wrote the first test for the issue I claimed", "Reviewed Fatima's PR"],
+                ["Wrote the first test for the issue I claimed", "Reviewed Fiona's PR"],
                 links=[issue(127, "C1"), pr(144), pr(146, "P2")],
                 learned=["How to write a parametrised test"],
                 nxt=["Open the PR with the new tests"],
             ),
         },
     ),
-    "chi-eze": (
-        "Chiamaka Eze",
+    "chloe-e": (
+        "Chloe Evans",
         "sam-sentinel",
         ["Go"],
         "Architect v2 CLI",
@@ -252,8 +252,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             ),
         },
     ),
-    "fatima-a": (
-        "Fatima Abdullahi",
+    "fiona-a": (
+        "Fiona Allen",
         "sam-sentinel",
         ["Python", "Rust"],
         "Architect v2 indexer",
@@ -273,8 +273,8 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
             ),
         },
     ),
-    "dmensah": (
-        "David Mensah",
+    "dmason": (
+        "David Mason",
         "sam-sentinel",
         ["Go", "Python"],
         "Architect v2 scheduler",
@@ -298,7 +298,7 @@ SPARTANS: dict[str, tuple[str, str, list[str], str, set[str], dict[str, dict[str
 
 # A Spartan who started Week 4 early writes this week too.
 EARLY: dict[str, dict[str, list[str]]] = {
-    "zainab-y": week(
+    "zoe-y": week(
         ["Picked issue 151, a larger parser change", "Wrote a plan in the issue"],
         links=[issue(151)],
         learned=["How to scope a bigger change"],
